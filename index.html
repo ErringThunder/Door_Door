@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/Gfe4Ie9pMRw?si=TIL_Gl4LWYgE9yRg" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css"
+>
+    <title>Which_Door</title>
+      <style>
+  :root {
+    --pico-font-family: Papyrus, cursive;
+    --pico-font-weight: 700;
+    --pico-font-size: 19px;
+    --pico-border-radius: 2rem;
+    --pico-typography-spacing-vertical: 1.5rem;
+    --pico-form-element-spacing-vertical: 1rem;
+    --pico-form-element-spacing-horizontal: 1.25rem;
+  }
+  h1 {
+    --pico-font-family: Papyrus, cursive;
+    --pico-font-weight: 500;
+    --pico-font-size: 55px;
+    --pico-typography-spacing-vertical: 0.5rem;
+  }
+  button {
+    --pico-font-weight: 700;
+  }
+    </style>
+
+<h1>Truth & Lie conundrum</h1>
+<p>
+  You have entered into a cavern with two doors to either side of you, on each of the doors is a face carved into it. As you enter they speak.
+</p>
+  </head>
+  <body>
+  <div id="main-content">
+    <main class="container">
+      <h1>One of these doors tells the truth, the other lies.</h1>
+      <article>I'm the correct door to open.</article>
+      <button onclick="window.location.href='https://www.youtube.com/watch?v=boaUpTtZUgA'" class="outline">Left door</button>
+      <article>I'm the correct door to open.</article>
+      <button  onclick="window.location.href='https://www.youtube.com/watch?v=2naim9F4010'"" class="outline">Right door</button>
+
+  </div>
+  </body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    #main-content {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+  <button id="reveal-btn">Listen to the doors.</button>
+
+  <script>
+    const button = document.getElementById('reveal-btn');
+    const content = document.getElementById('main-content');
+
+    button.addEventListener('click', function() {
+      content.style.display = 'block';
+      button.style.display = 'none';
+    });
+  </script>
+
+</body>
+</html>
